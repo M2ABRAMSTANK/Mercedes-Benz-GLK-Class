@@ -1,0 +1,9 @@
+# Synthetic decoder examples for Mercedes-Benz-GLK-Class.
+command_id: 7E0.7E8.228039|f=2013
+test_cases:
+- expected_values:
+    GLK_EOT_8039: 0
+  response: '7E80462803928'
+- expected_values:
+    GLK_EOT_8039: 216
+  response: '7E804628039C8'

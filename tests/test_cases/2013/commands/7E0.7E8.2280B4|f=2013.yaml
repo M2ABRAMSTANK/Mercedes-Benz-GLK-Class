@@ -1,0 +1,9 @@
+# Synthetic decoder examples for Mercedes-Benz-GLK-Class.
+command_id: 7E0.7E8.2280B4|f=2013
+test_cases:
+- expected_values:
+    GLK_FRP_80B4: 725
+  response: '7E8056280B42710'
+- expected_values:
+    GLK_FRP_80B4: 1450
+  response: '7E8056280B44E20'
