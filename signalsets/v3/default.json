@@ -38,21 +38,21 @@
   "signals": [
     {"id": "GLK_EOT", "path": "Engine", "fmt": { "len": 8, "max": 290, "min": -54, "mul": 27, "div": 20, "add": -54, "unit": "fahrenheit" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8039"}, "freq": 15, "filter": { "years": [2013] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8039"}, "freq": 5,
   "signals": [
-    {"id": "GLK_EOT_8039", "path": "Engine", "fmt": { "len": 8, "max": 290.25, "min": -54, "mul": 27, "div": 20, "add": -54, "unit": "fahrenheit" }, "name": "Engine oil temperature"}
+    {"id": "GLK_EOT_8039", "path": "Engine", "fmt": { "len": 8, "max": 290, "min": -54, "mul": 27, "div": 20, "add": -54, "unit": "fahrenheit" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "803A"}, "freq": 15, "filter": { "years": [2013] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "803A"}, "freq": 5,
   "signals": [
-    {"id": "GLK_RAD_T_803A", "path": "Engine", "fmt": { "len": 16, "max": 30719.53125, "mul": 15, "div": 32, "unit": "celsius" }, "name": "Radiator temperature"}
+    {"id": "GLK_RADIATOR_T_803A", "path": "Engine", "fmt": { "len": 16, "max": 30719, "mul": 15, "div": 32, "unit": "celsius" }, "name": "Radiator temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8090"}, "freq": 15, "filter": { "years": [2013] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8090"}, "freq": 1,
   "signals": [
-    {"id": "GLK_TANK_8090", "path": "Fuel", "fmt": { "len": 16, "max": 1730.124, "mul": 33, "div": 1250, "unit": "gallons" }, "name": "Fuel tank level"}
+    {"id": "GLK_FLI_8090", "path": "Fuel", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "liters" }, "name": "Fuel tank level", "suggestedMetric": "fuelTankLevel"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "80B4"}, "freq": 15, "filter": { "years": [2013] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "80B4"}, "freq": 1,
   "signals": [
-    {"id": "GLK_FRP_80B4", "path": "Fuel", "fmt": { "len": 16, "max": 4751.2875, "mul": 29, "div": 400, "unit": "psi" }, "name": "Fuel rail pressure"}
+    {"id": "GLK_FUEL_RAIL_P_80B4", "path": "Fuel", "fmt": { "len": 16, "max": 32767, "div": 2, "unit": "kilopascal" }, "name": "Fuel rail pressure"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"21": "30"}, "freq": 5, "dbgfilter": { "to": 2011, "from": 2013 },
   "signals": [
